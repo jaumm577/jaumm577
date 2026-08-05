@@ -1,4 +1,4 @@
-# 👨‍💻 João Pedro Gomes da Silva
+# João Pedro Gomes da Silva
 
 `Estudante de Análise e Desenvolvimento de Sistemas`
 
